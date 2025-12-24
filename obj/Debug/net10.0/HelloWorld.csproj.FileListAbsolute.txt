@@ -1,0 +1,14 @@
+/Users/sandeshghadage/DotNetPractice/HelloWorld/bin/Debug/net10.0/HelloWorld
+/Users/sandeshghadage/DotNetPractice/HelloWorld/bin/Debug/net10.0/HelloWorld.deps.json
+/Users/sandeshghadage/DotNetPractice/HelloWorld/bin/Debug/net10.0/HelloWorld.runtimeconfig.json
+/Users/sandeshghadage/DotNetPractice/HelloWorld/bin/Debug/net10.0/HelloWorld.dll
+/Users/sandeshghadage/DotNetPractice/HelloWorld/bin/Debug/net10.0/HelloWorld.pdb
+/Users/sandeshghadage/DotNetPractice/HelloWorld/obj/Debug/net10.0/HelloWorld.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sandeshghadage/DotNetPractice/HelloWorld/obj/Debug/net10.0/HelloWorld.AssemblyInfoInputs.cache
+/Users/sandeshghadage/DotNetPractice/HelloWorld/obj/Debug/net10.0/HelloWorld.AssemblyInfo.cs
+/Users/sandeshghadage/DotNetPractice/HelloWorld/obj/Debug/net10.0/HelloWorld.csproj.CoreCompileInputs.cache
+/Users/sandeshghadage/DotNetPractice/HelloWorld/obj/Debug/net10.0/HelloWorld.dll
+/Users/sandeshghadage/DotNetPractice/HelloWorld/obj/Debug/net10.0/refint/HelloWorld.dll
+/Users/sandeshghadage/DotNetPractice/HelloWorld/obj/Debug/net10.0/HelloWorld.pdb
+/Users/sandeshghadage/DotNetPractice/HelloWorld/obj/Debug/net10.0/HelloWorld.genruntimeconfig.cache
+/Users/sandeshghadage/DotNetPractice/HelloWorld/obj/Debug/net10.0/ref/HelloWorld.dll
